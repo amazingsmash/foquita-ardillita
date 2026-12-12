@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Canarias · Polonia</title>
+<style>
+*{box-sizing:border-box}body{height:100vh;margin:0;overflow:hidden;background:linear-gradient(#72c5f6,#d4f4ff 58%,#fff5dc 80%,#ffe4bb)}
+main,#sky{position:absolute;inset:0;width:100%;height:100%;overflow:hidden}
+#cast{position:absolute;width:min(112vw,101vh);height:auto;left:50%;top:44%;transform:translate(-50%,-50%);overflow:visible}
+nav{display:flex;position:absolute;bottom:7%;left:50%;transform:translateX(-50%);background:#16233af2;border:1px solid #ffffff50;border-radius:60px;padding:6px;box-shadow:0 10px 24px #11173138;width:min(340px,92vw);height:clamp(46px,10vh,66px)}
+nav:before{content:"";position:absolute;background:white;inset:6px 50% 6px 6px;border-radius:40px;transition:transform .35s cubic-bezier(.2,.8,.2,1.15)}
+nav.pl:before{transform:translateX(100%)}
+button{position:relative;flex:1;display:flex;align-items:center;justify-content:center;gap:9px;background:none;border:0;border-radius:50px;color:#fff;cursor:pointer;font:700 clamp(13px,4vw,16px) system-ui;transition:color .3s}
+button[aria-pressed=true]{color:#16233a}button:focus-visible{outline:3px solid #70dfff}
+i{width:24px;height:16px;border-radius:3px;box-shadow:0 0 0 1px #76809955;background:linear-gradient(90deg,white 33.33%,#0074cf 33.33% 66.66%,#ffce00 66.66%)}
+button+button i{background:linear-gradient(white 50%,#dc143c 50%)}
+.eye,.star{transform-box:fill-box;transform-origin:center}
+.star{animation:shine 3s ease-in-out infinite alternate}
+@keyframes shine{0%,20%{transform:scale(.3);opacity:.2}80%,100%{transform:scale(1.05);opacity:1}}
+@media(prefers-reduced-motion:reduce){.star{animation:none}nav:before{transition:none}}
+</style>
+<main>
+<svg id="sky" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs><path id="cloud" d="M0 0 Q-10 -25 28 -28 A50 50 0 0 1 124 -39 Q165 -53 174 -20 Q211 -25 215 0Z"/></defs>
+<g fill="white" opacity=".54"><use href="#cloud" transform="translate(24 234) scale(1.13)"/><use href="#cloud" transform="translate(902 155) scale(.67)"/><use href="#cloud" transform="translate(983 459) scale(1.38)"/><use href="#cloud" transform="translate(226 455) scale(.52)"/></g></svg>
+<svg id="cast" viewBox="-300 -240 600 480" role="img" aria-label="Foca de Canarias">
+<defs>
+<linearGradient id="metal"><stop stop-color="#364964"/><stop offset=".25" stop-color="#a7bed3"/><stop offset=".45" stop-color="white"/><stop offset=".7" stop-color="#7287a2"/><stop offset="1" stop-color="#2a3a50"/></linearGradient>
+<radialGradient id="ball" cx=".32" cy=".24" r=".78"><stop stop-color="#fffde1"/><stop offset=".28" stop-color="#ffdc67"/><stop offset=".7" stop-color="#e29324"/><stop offset="1" stop-color="#915022"/></radialGradient>
+<linearGradient id="shade" gradientUnits="userSpaceOnUse" x2="430"/>
+<clipPath id="cloth"><path id="fabric"/></clipPath>
+</defs>
+<ellipse cx="-130" cy="189" rx="100" ry="10" fill="url(#shadow)"/>
+<g transform="translate(-214 -128) rotate(-11)">
+<rect x="-6" y="-17" width="12" height="337" rx="5" fill="url(#metal)" stroke="#384c66" stroke-width="1.5"/>
+<circle cy="-23" r="11" fill="url(#ball)" stroke="#885929" stroke-width="1.5"/>
+<rect x="-8" y="-14" width="16" height="6" rx="2" fill="url(#metal)"/>
+<g clip-path="url(#cloth)">
+<rect width="480" height="400" y="-100" fill="#0072ce"/>
+<path id="white" fill="#fff"/><path id="gold" fill="#ffd000"/>
+<g id="polish"><path id="field" fill="white"/><path id="red" fill="#dc143c"/></g>
+<rect width="480" height="400" y="-100" fill="url(#shade)"/>
+<path id="hem" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1" stroke-dasharray="3 2"/>
+</g>
+<use href="#fabric" stroke="#122d50" stroke-opacity=".26" stroke-width="1.3" fill="none"/>
+<path d="M12 0V218" stroke="#617285" opacity=".44" stroke-width="1.5"/>
+<g fill="url(#metal)" stroke="#485670"><rect x="-8" y="6" width="19" height="6" rx="3"/><rect x="-8" y="204" width="19" height="6" rx="3"/></g>
+</g>
+<g transform="translate(24 64) scale(.755)">
+<defs>
+<linearGradient id="snow" x2=".28" y2="1"><stop stop-color="white"/><stop offset=".62" stop-color="#eefaff"/><stop offset="1" stop-color="#a1c4df"/></linearGradient>
+<linearGradient id="fur" x2=".2" y2="1"><stop stop-color="#ffb143"/><stop offset=".48" stop-color="#f77822"/><stop offset="1" stop-color="#bd411b"/></linearGradient>
+<linearGradient id="cream" x2="0" y2="1"><stop stop-color="#fffbe4"/><stop offset="1" stop-color="#ffd59e"/></linearGradient>
+<radialGradient id="shadow"><stop stop-color="#101832" stop-opacity=".45"/><stop offset="1" stop-color="#101832" stop-opacity="0"/></radialGradient>
+<g id="eye" stroke="none"><ellipse rx="15" ry="19" fill="#142039"/><ellipse cy="10" rx="9" ry="6" fill="#415477"/><circle cx="-5" cy="-7" r="6" fill="white"/><circle cx="6" cy="2" r="2.8" fill="white"/></g>
+<path id="spark" fill="white" d="M0 -21 Q2 -2 15 0 Q2 2 0 21 Q-2 2 -15 0 Q-2 -2 0 -21"/>
+<g id="smile"><path fill="#ed7780" d="M-13 9Q0 42 13 9Z" stroke-width="4"/><path d="M-23 5Q-14 17 0 4 Q14 17 23 5" fill="none" stroke-width="4"/><path d="M-12 -6 C-13 -14 13 -14 12 -6 Q0 11 -12 -6" fill="#20273b" stroke-width="3"/><ellipse cx="-3" cy="-8" rx="5" ry="2" fill="#78839a" stroke="none"/></g>
+</defs>
+<defs>
+<g id="drop"><path d="M0 -17C-3 -10 -11 -3 -10 4A10 10 0 0 0 10 4C11 -3 3 -10 0 -17Z" fill="#42ccff" stroke="#fff" stroke-width="2.5"/><ellipse cx="-4" cy="3" rx="2" ry="4" fill="white"/></g>
+<g id="leaf" stroke="#773d23" stroke-width="1.8" stroke-linecap="round"><path d="M-19 9Q-19 -15 20 -12Q14 15 -19 9Z" fill="currentColor"/><path d="M-24 13Q-9 2 11 -7M-9 3L-6 -5M0 -1L8 3" fill="none"/></g>
+<g id="foam"><path d="M-180 25Q-173 -23 -129 -6Q-171 -86 -110 -54Q-61 0 -84 -104C-85 -149 -35 -159 -43 -94Q-48 -17 -14 -45Q18 -72 22 -13Q59 -54 105 -77C162 -97 152 -42 110 -39Q67 -24 72 0Q147 -25 155 25" stroke="#fff" stroke-width="7" stroke-linejoin="round" fill="#37c7f7"/><path d="M-142 25Q-143 -8 -96 7Q-57 13 -58 -39Q-29 12 3 3Q40 -8 48 10L119 25" fill="#a2f5ff"/></g>
+</defs>
+<g id="effects"></g>
+<ellipse id="contact" cy="168" rx="210" ry="26" fill="url(#shadow)"/><g id="stars"></g>
+<g id="seal" stroke="#1b344c" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="url(#snow)">
+
+<g id="fluke"><path d="M-126 118C-203 127 -251 49 -211 40 Q-180 33 -158 72 C-180 -21 -108 0 -126 118Z"/><path d="M-190 66L-161 94M-145 52L-143 79" fill="none" stroke="#779bb9" stroke-width="4"/></g>
+<path d="M77 63Q141 74 178 140C192 173 117 164 83 131Z"/>
+<g id="torso"><path d="M-137 86C-56 81 -70 -6 54 -4C142 -1 159 154 71 163C-2 171 -115 170 -148 114Q-169 83 -137 86Z"/>
+<path d="M-72 105 Q-45 63 58 47C131 51 142 148 56 154Q-38 164 -72 105" fill="#fff" stroke="none"/>
+<g stroke="none" fill="#83a9c5"><ellipse cx="-89" cy="97" rx="12" ry="8"/><circle cx="-110" cy="109" r="6"/><ellipse cx="-61" cy="79" rx="8" ry="6"/></g>
+<path d="M17 89C-14 90 -85 161 -45 172Q-5 182 38 116"/><path d="M-36 154L-28 145M-21 159L-13 149" stroke="#7398b5" stroke-width="4"/>
+</g>
+<g id="sealHead">
+<path d="M-115 -22C-113 -83 -79 -137 -12 -143Q-36 -168 4 -155Q24 -182 32 -141C100 -130 121 -69 121 -18C148 94 -139 97 -115 -22Z"/>
+<path d="M-88 -77Q-63 -119 -28 -120" fill="none" stroke="white" stroke-width="11"/>
+<g fill="#ff9eac" stroke="none"><ellipse cx="-76" cy="2" rx="21" ry="12"/><ellipse cx="79" cy="2" rx="21" ry="12"/></g>
+<g fill="none" stroke-width="4"><path d="M-67 -63Q-58 -72 -48 -68M48 -68Q58 -72 67 -63"/><path d="M-44 10L-128 2M-45 19L-131 25M-43 27L-116 49M44 10L128 2M45 19L131 25M43 27L116 49"/></g>
+<g class="eye"><use href="#eye" x="-54" y="-27"/><use href="#eye" x="54" y="-27"/></g>
+<ellipse cy="12" rx="49" ry="33" fill="white" stroke="none"/>
+<use href="#smile" y="5"/>
+<path d="M-33 9h.1M-29 19h.1M33 9h.1M29 19h.1" stroke-width="5"/>
+</g></g>
+<g id="squirrel" transform="translate(2000)" stroke="#542336" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="url(#fur)">
+
+<g id="jump">
+<g id="tail"><path d="M12 133C111 115 131 52 114 -7C103 -45 78 -42 73 -83C65 -148 146 -184 202 -128C267 -63 236 77 165 128C118 162 56 160 12 148Z"/>
+<path d="M66 142C172 124 215 5 182 -81C234 -9 192 127 66 142Z" stroke="none" fill="#ffb54d"/>
+<path d="M86 -74C72 -120 132 -168 182 -133C137 -143 100 -101 126 -50Q102 -70 101 -88Q91 -81 94 -61Z" fill="#ffe2a1" stroke="none"/>
+<path d="M151 -126Q175 -120 186 -100" stroke="#ffd774" stroke-width="8" fill="none"/></g>
+<g id="body" transform="translate(-36)">
+<path d="M-59 35C-104 57 -102 166 -34 163H44C113 154 94 52 55 27Z"/>
+<ellipse cy="97" rx="58" ry="65" fill="url(#cream)" stroke="none"/>
+<path d="M-25 166Q-27 122 -71 139C-120 162 -76 180 -25 166ZM25 166Q27 122 71 139C120 162 76 180 25 166Z"/>
+<g id="squirrelHead">
+<g id="ear"><path d="M-93 -71Q-120 -123 -86 -184L-79 -164L-66 -183Q-42 -156 -41 -105Z"/><path d="M-83 -95Q-92 -131 -76 -147Q-60 -135 -57 -104" fill="#ff9881" stroke="none"/></g><use href="#ear" transform="scale(-1 1)"/>
+<path d="M-106 -37Q-103 -118 -17 -125L-31 -144Q-8 -145 5 -132L15 -150Q31 -143 33 -121Q103 -109 106 -37L119 -41L109 -20L124 -18C101 86 -101 86 -124 -18L-109 -20L-119 -41Z"/>
+<path d="M-117 -13Q-96 -43 -58 -20Q-34 -11 -21 -33Q0 -53 21 -33Q34 -11 58 -20Q96 -43 117 -13C91 77 -91 77 -117 -13Z" stroke="none" fill="url(#cream)"/>
+<path d="M-68 -79Q-58 -88 -46 -84M46 -84Q58 -88 68 -79" stroke-width="5" fill="none"/>
+<g class="eye"><use href="#eye" x="-54" y="-46"/><use href="#eye" x="54" y="-46"/></g>
+<g fill="#fa8871" stroke="none"><ellipse cx="-78" cy="-7" rx="19" ry="10"/><ellipse cx="78" cy="-7" rx="19" ry="10"/></g>
+<use href="#smile" y="-14"/><path d="M-8 -5V5Q0 10 8 5V-5L0 -9Z" fill="white" stroke-width="3"/>
+</g>
+<g id="nut"><path d="M-38 87Q-41 126 0 143Q41 126 38 87" fill="#df8735"/><path d="M0 74Q-5 57 9 53" fill="none" stroke-width="9"/><path d="M-43 92C-51 49 51 49 43 92Q0 106 -43 92Z" fill="#92502d"/><path d="M-23 81L-15 76M-5 84L3 79M15 81L21 77" stroke="#d89759" stroke-width="5"/>
+<path d="M-72 72C-42 68 -15 85 -23 105Q-34 126 -73 102M72 72C42 68 15 85 23 105Q34 126 73 102"/></g>
+</g></g></g>
+<g id="spray"></g></g></svg>
+<nav aria-label="País"><button aria-pressed="true"><i></i>Canarias</button><button aria-pressed="false"><i></i>Polonia</button></nav>
+</main>
+<script>
+const el=id=>document.getElementById(id),buttons=[...document.querySelectorAll('button')],nav=document.querySelector('nav'),motion=matchMedia('(prefers-reduced-motion: reduce)');
+const set=(id,v)=>el(id).setAttribute('transform',v),path=(id,v)=>el(id).setAttribute('d',v);
+const {sin,cos,PI}=Math,clamp=x=>Math.min(1,Math.max(0,x)),ease=x=>x*x*(3-2*x);
+[[-187,-90,1],[-145,-147,.48],[180,-124,.8],[199,-84,.38],[224,64,.61],[-220,-38,.42]].forEach(([x,y,s],i)=>el('stars').insertAdjacentHTML('beforeend','<g transform="translate('+x+' '+y+') scale('+s+')"><use class="star" href="#spark" style="animation-delay:-'+i*.8+'s"/></g>'));
+let target=0,p=.59,last=performance.now(),blink=2;
+function select(i){
+ target=i;nav.classList.toggle('pl',!!i);
+ buttons.forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
+ el('cast').setAttribute('aria-label',i?'Ardilla de Polonia':'Foca de Canarias');
+}
+buttons.forEach((b,i)=>b.onclick=()=>select(i));
+nav.onkeydown=e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){const i=+(e.key==='ArrowRight');select(i);buttons[i].focus()}};
+const stops=Array.from({length:85},()=>el('shade').appendChild(document.createElementNS('http://www.w3.org/2000/svg','stop')));
+function drawFlag(t,mix){
+ const phase=u=>u*11.3-t*2.85+.36*sin(u*6-t*1.1);
+ function point(u,v){
+  const q=phase(u)+.45*v*u;
+  const z=Math.sqrt(u)*(46*sin(q)+10*sin(2*q+.8));
+  const scale=900/(900+u*100-z);
+  const x=6+u*435*(.45*scale+.55/(1+u/9));
+  const y=108+((v-.5)*218+u*(8+13*sin(6*u-2*t))+z*.51)*scale;
+  return x.toFixed(2)+' '+y.toFixed(2);
+ }
+ function patch(a,b,top=0,bottom=1){
+  const count=Math.ceil((b-a)*84)||1;
+  let d='M';
+  for(let i=0;i<=count;i++)d+=point(a+(b-a)*i/count,top)+' ';
+  for(let i=count;i>=0;i--)d+=point(a+(b-a)*i/count,bottom)+' ';
+  return d+'Z';
+ }
+ path('fabric',patch(0,1));
+ path('white',patch(0,1/3));
+ path('gold',patch(2/3,1));
+ path('field',patch(1-mix,1));
+ path('red',patch(1-mix,1,.5));
+ path('hem',patch(.024,.988,.022,.978));
+ stops.forEach((s,i)=>{
+  const u=i/84,q=phase(u)+.22*u;
+  const light=(.13+.19*Math.sqrt(u))*(sin(q)-.52*cos(q)+.32*sin(q*2+.6))-.035;
+  s.setAttribute('offset',parseFloat(point(u,.5))/430);
+  s.setAttribute('stop-color',light>0?'#ffffff':'#091731');
+  s.setAttribute('stop-opacity',Math.abs(light));
+ });
+}
+const particles=[];
+let flagMix=0,clock=0,previous=[1,1],intro=true;
+function emit(kind,x,y,life,pose,color){
+ const node=document.createElementNS('http://www.w3.org/2000/svg','use');
+ node.setAttribute('href','#'+kind);
+ if(color)node.style.color=color;
+ el(kind==='foam'||(kind==='drop'&&y!==157&&particles.length%2===0)?'spray':'effects').append(node);
+ particles.push({node,x,y,life,pose,start:clock});
+}
+function burst(water,x,y,corner){
+ if(water&&corner)emit('foam',x,y,.78,u=>[0,-25,0,.75+u,1.65*sin(PI*Math.sqrt(u))]);
+ const colors=['#ef7736','#f5b523','#91b941','#d85827','#ffce46'];
+ const count=water?(corner?19:10):(corner?3:2);
+ for(let i=0;i<count;i++){
+  const side=i%2?1:-1,r=Math.random(),speed=100+Math.random()*240;
+  const dx=corner?(water?1:-1)*(r*510-125):side*(130+170*r);
+  const height=(corner?2.8:1.55)*speed;
+  const size=.55+Math.random()*.82;
+  if(water){
+   emit('drop',x+(corner?side*90*Math.random():side*80),y,.63+r*.44,u=>{
+    const dy=-height*u+height*1.14*u*u;
+    return [dx*u,dy,Math.atan2(dx,height*(1-2.28*u))*180/PI,size,size*1.24];
+   });
+  }else{
+   const length=3.45+.32*Math.random();
+   const drift=corner?[-45,-185,-300][i]:side*185;
+   emit('leaf',x+(corner?-110*i:side*130),y+(corner?90-i*65:0),1.15+.16*i,u=>[
+    drift*u+28*sin(9*u+i),corner?u*(480-90*i)-25*sin(PI*u):u*(740*(u-1)+45),
+    35+i*55+side*230*u,length,length*(.78+.22*cos(9*u+i))],colors[corner?i:i+3]);
+  }
+ }
+}
+function updateEffects(){
+ for(let i=particles.length-1;i>=0;i--){
+  const item=particles[i],u=(clock-item.start)/item.life;
+  if(u>=1||motion.matches){item.node.remove();particles.splice(i,1);continue}
+  const [x,y,angle,w,h]=item.pose(u);
+  item.node.setAttribute('transform','translate('+(item.x+x)+' '+(item.y+y)+') rotate('+angle+') scale('+w+' '+h+')');
+  item.node.setAttribute('opacity',clamp((1-u)*3));
+ }
+}
+function moveAnimals(t,dt){
+ clock+=dt/1000;
+ const scale=el('cast').getBoundingClientRect().width/600;
+ const left=(-innerWidth/2/scale-24)/.755,right=(innerWidth/2/scale-24)/.755;
+ const bottom=(innerHeight*.56/scale-64)/.755,top=(-innerHeight*.44/scale-64)/.755;
+ const a=clamp(p/.59),b=intro?1:clamp((1-p)/.59);
+ const breath=sin(t*2.6);
+ for(const [index,d] of [a,b].entries()){
+  const water=index===0,old=previous[index];
+  if(!motion.matches){
+   if((old>.84&&d<=.84)||(old<.74&&d>=.74))
+    burst(water,water?left+92:right-75,water?bottom-25:top+38,true);
+   if(old>.21&&d<=.21)burst(water,0,157,false);
+  }
+  previous[index]=d;
+  const u=clamp((d-.21)/.79);
+  const bounce=sin(PI*d/.21);
+  const squash=d<.21?.145*sin(2*PI*d/.21)*Math.sqrt(d/.21):0;
+  let x,y,angle;
+  if(water){
+   x=left*u-230*u**5;
+   y=bottom*u*u-4*210*u*(1-u)+210*u**6;
+   angle=-39*sin(PI*u)+13*sin(2*PI*u);
+  }else{
+   x=right*(.55*u+.45*u*u)+255*u**6;
+   y=top*(1.65*u-.65*u*u)-210*u**6;
+   angle=28*sin(PI*u)-10*sin(2*PI*u);
+  }
+  if(d<.21)y=-18*bounce*bounce;
+  const sy=1+squash+.06*sin(PI*u);
+  set(water?'seal':'squirrel','translate('+x+' '+y+') rotate('+angle+') translate(0 168) scale('+(1/sy)+' '+sy+') translate(0 -168)');
+  if(d<.5){
+   set('contact','translate('+x+' 0) scale('+(1-.55*u)+' 1)');
+   el('contact').style.opacity=clamp(1-4*u);
+  }
+ }
+ if(a>=.5&&b>=.5)el('contact').style.opacity=0;
+ set('sealHead','translate(30 '+(-14+4*breath)+') rotate('+(-6+3*sin(t*1.6))+')');
+ set('fluke','rotate('+(10*sin(t*3)+17*sin(a*14))+' -141 103)');
+ set('torso','translate(0 164) scale(1 '+(1+.024*breath)+') translate(0 -164)');
+ set('tail','rotate('+(6*sin(t*3)+13*sin(PI*b*2))+' 68 124)');
+ updateEffects();
+}
+function draw(now){
+ const t=motion.matches?0:now/1000,dt=Math.min(64,now-last);last=now;
+ p=motion.matches?target:p+Math.sign(target-p)*Math.min(Math.abs(target-p),dt/1650);
+ if(p===0||target===1)intro=false;
+ const desired=intro?0:ease(clamp((p-.14)/.72));
+ flagMix=motion.matches?desired:flagMix+Math.sign(desired-flagMix)*Math.min(Math.abs(desired-flagMix),dt/490);
+ drawFlag(t,flagMix);
+ moveAnimals(t,dt);
+ const breath=sin(t*2.6);
+ set('squirrelHead','translate(0 '+(4*breath)+') rotate('+(4*sin(t*1.8))+' 0 30)');
+ set('nut','translate(0 '+(3*breath)+')');
+ if(t>blink+.12)blink=t+2+Math.random()*3;
+ document.querySelectorAll('.eye').forEach(g=>g.style.transform='scaleY('+Math.max(.055,clamp(Math.abs(t-blink)*10))+')');
+ requestAnimationFrame(draw);
+}
+draw(last);
+</script></html>
